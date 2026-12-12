@@ -1,7 +1,7 @@
 # SQL Party
 
 This repository contains PostgreSQL query examples for users, products, and
-categories. The five files in `sql/` contain 50 numbered queries.
+categories, plus a dedicated forum database project.
 
 ## Query files
 
@@ -11,6 +11,13 @@ categories. The five files in `sql/` contain 50 numbered queries.
 - `04_user_product_queries.sql` - queries joining users, products, and categories
 - `05_advanced_product_queries.sql` - subqueries, aggregates, and window functions
 
-The queries assume the columns described at the top of each file. No database
-schema is included in this repository, so verify those assumptions before
-running them against a database.
+The existing query examples assume the columns described at the top of each
+file. No schema for those examples is included in this repository, so verify
+the assumptions before running them against a database.
+
+## Forum project
+
+[`apps/forum/`](../apps/forum/README.md) contains a separate PostgreSQL schema,
+seed data, scoped DML examples, and queries for a forum's users, categories,
+threads, and replies. Its scripts use the `forum` schema and do not change the
+existing examples in `sql/`.

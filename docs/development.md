@@ -5,8 +5,8 @@
 - The examples use PostgreSQL syntax.
 - Query files are grouped by topic and numbered consecutively from 1 to 50.
 - Keep each file's ten-query range and the five-file split intact.
-- Queries assume the columns listed in the SQL file headers; this repository
-  does not include database schema or seed data.
+- The existing numbered query set assumes the columns listed in its file
+  headers; the repository does not include a schema or seed data for that set.
 
 ## Running queries
 
@@ -17,6 +17,11 @@ the selected file, for example:
 psql -d "$DATABASE_URL" -f sql/01_users.sql
 ```
 
-All current examples are `SELECT` queries. Check the target schema before
+The examples under `sql/` are `SELECT` queries. Check the target schema before
 running them; a successful connection does not guarantee that the assumed
 tables or columns exist.
+
+The forum project under `apps/forum/` is separate and includes its own DDL and
+DML. Follow its [README](../apps/forum/README.md) to create the `forum` schema,
+load sample data, run scoped DML examples, and execute its queries. Run the DML
+example script only against a development or disposable database.
