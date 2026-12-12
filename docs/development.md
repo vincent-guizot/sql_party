@@ -21,7 +21,7 @@ The examples under `sql/` are `SELECT` queries. Check the target schema before
 running them; a successful connection does not guarantee that the assumed
 tables or columns exist.
 
-The forum project under `apps/forum/` is separate and includes its own DDL and
-DML. Follow its [README](../apps/forum/README.md) to create the `forum` schema,
-load sample data, run scoped DML examples, and execute its queries. Run the DML
-example script only against a development or disposable database.
+The forum project under `apps/forum/` includes its own DDL, DML, and Node.js
+database client. Follow its [README](../apps/forum/README.md) to create the
+`forum` schema, load sample data, run scoped DML examples, and use the CLI.
+Run the DML example script only against a development or disposable database.

@@ -10,6 +10,6 @@ self-contained forum database project.
 Repository layout:
 
 - `sql/` — 50 numbered query examples in five files
-- `apps/forum/` — forum schema, sample data changes, and query examples
+- `apps/forum/` — forum SQL project and Node.js database client
 - `files/` — reserved for supporting files
 - `docs/` — project and development documentation

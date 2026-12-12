@@ -1,7 +1,8 @@
-# Forum SQL Project
+# Forum Project
 
-A PostgreSQL-only forum database example. The `forum` schema keeps these
-tables separate from the repository's existing query examples.
+A PostgreSQL forum database example with SQL scripts and a small Node.js CLI.
+The `forum` schema keeps its tables separate from the repository's existing
+query examples.
 
 ## Core model
 
@@ -10,8 +11,8 @@ tables separate from the repository's existing query examples.
 - `threads` store a topic's title and opening body.
 - `posts` store replies to a thread.
 
-This example intentionally omits authentication, nested replies, tags,
-reactions, and moderation.
+This starter intentionally omits authentication, a web server/API, nested
+replies, tags, reactions, and moderation.
 
 ## Files and execution order
 
@@ -40,3 +41,27 @@ Query examples are grouped by use case:
 - `queries/03_activity_summaries.sql` — category and user activity summaries.
 
 Each query file can be run with `psql "$DATABASE_URL" -f <path>`.
+
+## Run the Node.js example
+
+The CLI requires Node.js 20.6 or newer. After creating the schema and loading
+the seed data above:
+
+```sh
+cd apps/forum
+npm install
+cp .env.example .env
+```
+
+Set `DATABASE_URL` in `.env` to the same PostgreSQL database used by the SQL
+scripts, then run:
+
+```sh
+npm start
+npm start -- postgresql-first-steps
+```
+
+The first command lists recent threads; the second displays a thread and its
+replies by slug. Database access is implemented in `src/database.js`, and
+parameterized thread queries are in `src/forum.js`. Do not commit `.env`;
+`apps/forum/.gitignore` excludes it.
