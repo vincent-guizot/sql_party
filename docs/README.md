@@ -18,6 +18,6 @@ the assumptions before running them against a database.
 ## Forum project
 
 [`apps/forum/`](../apps/forum/README.md) contains a separate PostgreSQL schema,
-seed data, scoped DML examples, and queries for a forum's users, categories,
-threads, and replies. Its scripts use the `forum` schema and do not change the
-existing examples in `sql/`.
+seed data, scoped DML examples, forum queries, and a Node.js CLI that reads
+threads from the database. Its scripts use the `forum` schema and do not change
+the existing examples in `sql/`.
